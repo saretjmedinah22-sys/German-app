@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "App__German",
+			"path": "."
+		},
+		{
+			"name": "marcacion_app",
+			"path": "../../desarrollo/marcacion_app"
+		}
+	],
+	"settings": {}
+}
